@@ -9,7 +9,6 @@ import {
   Mail,
   Menu,
   Moon,
-  Phone,
   Send,
   Sun,
   X,
@@ -210,10 +209,6 @@ export default function App() {
                 <a href={PROFILE.emailHref}>
                   <Mail size={15} />
                   {PROFILE.email}
-                </a>
-                <a href={PROFILE.phoneHref}>
-                  <Phone size={15} />
-                  {PROFILE.phone}
                 </a>
               </div>
             </div>
@@ -497,7 +492,7 @@ export default function App() {
               <h2>Reach out directly</h2>
               <p className="lead-sub">
                 If you&apos;re hiring for a Full-Stack or Web Developer role or want to talk about
-                VetNet, you can call, email, or message me below.
+                VetNet, you can email or message me below.
               </p>
             </div>
 
@@ -518,24 +513,6 @@ export default function App() {
                     aria-label="Copy email"
                   >
                     {copiedKey === 'email' ? <Check size={15} /> : <Copy size={15} />}
-                  </button>
-                </div>
-
-                <div className="contact-row">
-                  <a href={PROFILE.phoneHref} className="contact-main">
-                    <Phone size={18} />
-                    <div>
-                      <small>Phone</small>
-                      <strong>{PROFILE.phone}</strong>
-                    </div>
-                  </a>
-                  <button
-                    type="button"
-                    className="copy-btn"
-                    onClick={() => copyValue('phone', PROFILE.phone)}
-                    aria-label="Copy phone number"
-                  >
-                    {copiedKey === 'phone' ? <Check size={15} /> : <Copy size={15} />}
                   </button>
                 </div>
 

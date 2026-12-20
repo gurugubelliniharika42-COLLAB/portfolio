@@ -3,8 +3,6 @@ export const PROFILE = {
   fullName: 'Gurugubelli Niharika',
   role: 'Full-Stack Developer & Web Designer',
   location: 'Srikakulam, Andhra Pradesh',
-  phone: '+91 9392439536',
-  phoneHref: 'tel:+919392439536',
   email: 'niharikagurugubelli86@gmail.com',
   emailHref: 'mailto:niharikagurugubelli86@gmail.com',
   linkedin: 'https://www.linkedin.com/in/niharika-gurugubelli',
