@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://portfolio-snowy-phi-99.vercel.app/sitemap.xml
